@@ -1,4 +1,4 @@
-# ☁️ SkyCast — Weather Intelligence Dashboard
+# ☁️ SkyCast - Weather Intelligence Dashboard
 
 SkyCast is a modern weather application featuring a premium glassmorphism design. It provides users with real-time weather information through a clean, visually appealing, and user-friendly interface.
 
