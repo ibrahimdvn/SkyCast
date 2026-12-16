@@ -173,11 +173,8 @@ cp .env.example .env
 # 4. Generate application key
 php artisan key:generate
 
-# 5. Configure database in .env
-DB_CONNECTION=mysql
-DB_DATABASE=skycast
-DB_USERNAME=root
-DB_PASSWORD=
+# 5. Create the SQLite database file (DB_CONNECTION=sqlite in .env.example)
+php -r "touch('database/database.sqlite');"
 
 # 6. Run migrations
 php artisan migrate
