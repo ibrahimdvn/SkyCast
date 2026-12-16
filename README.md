@@ -8,6 +8,9 @@ With its dynamic backgrounds, elegant interface, and personalized dashboard, Sky
 
 ## 📸 Screenshots
 
+### App Icon
+![SkyCast Favicon](public/images/favicon.png)
+
 ### Welcome Page
 A modern landing page introducing SkyCast and its features.
 
