@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>SkyCast — Weather Intelligence</title>
+    <title>SkyCast - Weather Intelligence</title>
     
     <!-- Favicon & App Icons -->
     <link rel="icon" type="image/png" href="/favicon.png">
@@ -12,8 +12,8 @@
     <meta name="theme-color" content="#4b5d67">
     
     <!-- SEO -->
-    <meta name="description" content="SkyCast — Real-time weather intelligence with hyper-accurate forecasts, hourly data, and a premium glassmorphism dashboard.">
-    <meta property="og:title" content="SkyCast — Weather Intelligence">
+    <meta name="description" content="SkyCast - Real-time weather intelligence with hyper-accurate forecasts, hourly data, and a premium glassmorphism dashboard.">
+    <meta property="og:title" content="SkyCast - Weather Intelligence">
     <meta property="og:description" content="Real-time weather forecasts in a premium, distraction-free interface.">
     <meta property="og:image" content="/favicon.png">
     <meta property="og:type" content="website">
@@ -61,18 +61,18 @@
         }
         
         .glass-panel {
-            background: linear-gradient(135deg, rgba(255,255,255,0.12) 0%, rgba(255,255,255,0.02) 100%);
-            backdrop-filter: blur(24px);
-            -webkit-backdrop-filter: blur(24px);
-            border: 1px solid rgba(255,255,255,0.15);
-            box-shadow: 0 8px 32px 0 rgba(0,0,0,0.15), inset 0 1px 1px rgba(255,255,255,0.2);
+            background: linear-gradient(135deg, rgba(255,255,255,0.08) 0%, rgba(255,255,255,0.015) 100%);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.12);
+            box-shadow: 0 8px 32px 0 rgba(0,0,0,0.2), inset 0 1px 1px rgba(255,255,255,0.12);
             border-radius: 1.5rem;
         }
 
         .glass-pill {
             background: rgba(255,255,255,0.1);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
             border: 1px solid rgba(255,255,255,0.15);
             border-radius: 9999px;
             transition: all 0.3s ease;
@@ -83,7 +83,7 @@
         }
 
         .bg-gradient-clear { background: linear-gradient(160deg, #4facfe 0%, #00f2fe 100%); }
-        .bg-gradient-clouds { background: linear-gradient(160deg, #8ba3ba 0%, #4b5d67 100%); }
+        .bg-gradient-clouds { background: linear-gradient(160deg, #475569 0%, #1e293b 100%); }
         .bg-gradient-rain { background: linear-gradient(160deg, #2b5876 0%, #4e4376 100%); }
         .bg-gradient-snow { background: linear-gradient(160deg, #e0c3fc 0%, #8ec5fc 100%); }
         .bg-gradient-night { background: linear-gradient(160deg, #0f2027 0%, #203a43 50%, #2c5364 100%); }
@@ -99,18 +99,10 @@
         .mesh-blob {
             position: absolute;
             border-radius: 50%;
-            filter: blur(80px);
-            opacity: 0.6;
-            animation: float 20s infinite ease-in-out alternate;
+            opacity: 1;
         }
-        .blob-1 { width: 600px; height: 600px; top: -100px; left: -100px; background: rgba(255,255,255,0.15); }
-        .blob-2 { width: 500px; height: 500px; bottom: -50px; right: -50px; background: rgba(255,255,255,0.1); animation-delay: -5s; }
-
-        @keyframes float {
-            0% { transform: translate(0, 0) scale(1); }
-            50% { transform: translate(50px, 30px) scale(1.1); }
-            100% { transform: translate(-20px, -40px) scale(0.9); }
-        }
+        .blob-1 { width: 600px; height: 600px; top: -100px; left: -100px; background: radial-gradient(circle, rgba(255,255,255,0.08) 0%, transparent 70%); }
+        .blob-2 { width: 500px; height: 500px; bottom: -50px; right: -50px; background: radial-gradient(circle, rgba(255,255,255,0.05) 0%, transparent 70%); }
 
         .no-scrollbar::-webkit-scrollbar { display: none; }
         .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }

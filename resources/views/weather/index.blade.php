@@ -56,7 +56,7 @@
                 </div>
             </a>
             @auth
-                <div class="text-sm font-medium text-blue-300 tracking-wide mt-1 animate-pulse">
+                <div class="text-sm font-medium text-blue-300 tracking-wide mt-1">
                     {{ $greeting }} <i class="fa-solid fa-hand-sparkles text-xs ml-1"></i>
                 </div>
             @endauth
@@ -352,7 +352,7 @@
     // Call immediately to prevent empty text or flashing
     updateClock();
     
-    // Update every second so the minute rolls over precisely
-    setInterval(updateClock, 1000);
+    // The displayed value only has minute precision.
+    setInterval(updateClock, 60000);
 </script>
 @endsection
